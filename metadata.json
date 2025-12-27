@@ -1,0 +1,5 @@
+{
+  "name": "Email System Setup",
+  "description": "A comprehensive email delivery infrastructure dashboard managing templates, providers (SendGrid/Postmark), delivery tracking, and bounce handling.",
+  "requestFramePermissions": []
+}
